@@ -1,0 +1,80 @@
+{
+  "id": "demo-prelims-01",
+  "title_en": "Prelims Foundation Mini Test",
+  "title_hi": "प्रारंभिक परीक्षा आधारभूत मिनी टेस्ट",
+  "subject": "GS Paper I",
+  "duration_minutes": 12,
+  "marks_correct": 2,
+  "negative_marks": 0.66,
+  "questions": [
+    {
+      "id": 1,
+      "en": "Which of the following is the correct constitutional position of the Finance Commission of India?",
+      "hi": "भारत के वित्त आयोग की संवैधानिक स्थिति के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+      "opts_en": [
+        "It is constituted under Article 280",
+        "It is a statutory body constituted by Parliament",
+        "It is a permanent body with fixed annual membership",
+        "It submits its report only to the Prime Minister"
+      ],
+      "opts_hi": [
+        "इसका गठन अनुच्छेद 280 के अंतर्गत होता है",
+        "यह संसद द्वारा गठित एक वैधानिक निकाय है",
+        "यह निश्चित वार्षिक सदस्यता वाला स्थायी निकाय है",
+        "यह अपनी रिपोर्ट केवल प्रधानमंत्री को देता है"
+      ],
+      "correct": 0,
+      "explanation_en": "The President constitutes a Finance Commission under Article 280, ordinarily every five years or earlier if necessary.",
+      "explanation_hi": "राष्ट्रपति अनुच्छेद 280 के अंतर्गत सामान्यतः प्रत्येक पाँच वर्ष में या आवश्यकता पड़ने पर पहले वित्त आयोग का गठन करते हैं।",
+      "topic": "Polity",
+      "level": "Easy",
+      "reason": "Factual clarity"
+    },
+    {
+      "id": 2,
+      "en": "With reference to inflation, consider the following statements: 1. Headline inflation includes food and fuel. 2. Core inflation generally excludes food and fuel. Which is correct?",
+      "hi": "मुद्रास्फीति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. हेडलाइन मुद्रास्फीति में खाद्य और ईंधन शामिल होते हैं। 2. कोर मुद्रास्फीति में सामान्यतः खाद्य और ईंधन शामिल नहीं होते। सही विकल्प चुनिए।",
+      "opts_en": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "opts_hi": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correct": 2,
+      "explanation_en": "Headline CPI reflects the full basket; core measures commonly remove volatile food and fuel components, though definitions can vary.",
+      "explanation_hi": "हेडलाइन CPI पूरी बास्केट को दर्शाता है; कोर माप में सामान्यतः अस्थिर खाद्य और ईंधन घटक हटाए जाते हैं, हालांकि परिभाषाएँ अलग हो सकती हैं।",
+      "topic": "Economy",
+      "level": "Moderate",
+      "reason": "Conceptual clarity"
+    },
+    {
+      "id": 3,
+      "en": "Which one of the following is an example of an in-situ conservation method?",
+      "hi": "निम्नलिखित में से कौन-सा स्थल-पर (In-situ) संरक्षण का उदाहरण है?",
+      "opts_en": [
+        "Seed bank",
+        "Botanical garden",
+        "National park",
+        "Cryopreservation"
+      ],
+      "opts_hi": [
+        "बीज बैंक",
+        "वनस्पति उद्यान",
+        "राष्ट्रीय उद्यान",
+        "क्रायोप्रिजर्वेशन"
+      ],
+      "correct": 2,
+      "explanation_en": "In-situ conservation protects species in their natural habitats. National parks are protected natural areas.",
+      "explanation_hi": "स्थल-पर संरक्षण प्रजातियों को उनके प्राकृतिक आवास में सुरक्षित रखता है। राष्ट्रीय उद्यान संरक्षित प्राकृतिक क्षेत्र हैं।",
+      "topic": "Environment",
+      "level": "Easy",
+      "reason": "Revision gap"
+    }
+  ]
+}

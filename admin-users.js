@@ -1,0 +1,2 @@
+import {clients,json,requireAdmin} from './_shared.js';
+export async function onRequestGet({request,env}){try{const {user,admin}=await clients(request,env);await requireAdmin(user,admin);const {data,error}=await admin.auth.admin.listUsers({page:1,perPage:100});if(error)throw error;return json({users:(data.users||[]).map(u=>({id:u.id,email:u.email,created_at:u.created_at,last_sign_in_at:u.last_sign_in_at,confirmed:!!u.email_confirmed_at}))});}catch(e){return json({error:e.message||'Server error'},e.status||500)}}
